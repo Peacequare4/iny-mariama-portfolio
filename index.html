@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Iny Mariama - Modèle photo/booking</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav id="navbar">
+        <a href="#" class="logo">Iny Mariama</a>
+        <button class="mobile-menu-btn">
+            <i class="fas fa-bars"></i>
+        </button>
+        <ul class="nav-links">
+            <li><a href="#accueil">Accueil</a></li>
+            <li><a href="#portfolio">Portfolio</a></li>
+            <li><a href="#about">À propos</a></li>
+            <li><a href="#measurements">Mensurations</a></li>
+            <li><a href="#video">Vidéo</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- Progress Bar -->
+    <div class="progress-container">
+        <div class="progress-bar" id="progressBar"></div>
+    </div>
+
+    <!-- Accueil -->
+    <section id="accueil">
+        <div class="hero-content">
+            <h1 class="hero-name">Iny Mariama</h1>
+            <p class="hero-tagline">L'Étoile de N'Djamena à Douala</p>
+            <p class="hero-subtitle">Mannequin. Originaire de N'Djamena, basée à Douala.</p>
+        </div>
+        <div class="african-pattern"></div>
+        <a href="#portfolio" class="scroll-indicator">
+            <i class="fas fa-chevron-down"></i>
+        </a>
+    </section>
+
+    <!-- Portfolio -->
+    <section id="portfolio">
+        <div class="container">
+            <div class="section-header">
+                <h2>Portfolio</h2>
+            </div>
+            <div class="portfolio-filters">
+                <button class="filter-btn active" data-filter="all">Tous</button>
+                <button class="filter-btn" data-filter="editorial">Éditoriaux</button>
+                <button class="filter-btn" data-filter="beauty">Beauté</button>
+                <button class="filter-btn" data-filter="commercial">Commercial</button>
+                <button class="filter-btn" data-filter="runway">Runway</button>
+                <button class="filter-btn" data-filter="digitals">Digitals</button>
+            </div>
+            <div class="portfolio-grid">
+                <!-- Généré dynamiquement par JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Lightbox -->
+    <div class="lightbox" id="lightbox">
+        <button class="lightbox-close">&times;</button>
+        <button class="lightbox-prev">&lt;</button>
+        <button class="lightbox-next">&gt;</button>
+        <div class="lightbox-content">
+            <img src="" alt="">
+        </div>
+    </div>
+
+    <!-- About -->
+    <section id="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2>À Propos</h2>
+                    <p>Née à N'Djamena, Iny Mariama a développé une passion pour l'art et l'expression dès son plus jeune âge. Son parcours l'a menée à Douala pour des études en communication, où sa présence unique et sa photogénie l'ont naturellement guidée vers le mannequinat.</p>
+                    <p>Forte d'une double culture et d'une détermination sans faille, elle aspire à collaborer avec des créateurs qui partagent sa vision d'une beauté authentique et plurielle. Polyvalente et professionnelle, Iny apporte une énergie singulière à chaque projet.</p>
+                </div>
+                <div class="about-portrait" id="aboutPortrait"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Measurements -->
+    <section id="measurements">
+        <div class="container">
+            <div class="section-header">
+                <h2>Mensurations</h2>
+            </div>
+            <div class="measurements-content-simple">
+                <div class="measurement-info-center">
+                    <h3>Mesures Professionnelles</h3>
+                    <div class="measurement-list-center">
+                        <div class="measurement-row">
+                            <div class="measurement-item">
+                                <p>Hauteur</p>
+                                <span>175 cm</span>
+                            </div>
+                            <div class="measurement-item">
+                                <p>Poitrine</p>
+                                <span>85 cm</span>
+                            </div>
+                        </div>
+                        <div class="measurement-row">
+                            <div class="measurement-item">
+                                <p>Taille</p>
+                                <span>60 cm</span>
+                            </div>
+                            <div class="measurement-item">
+                                <p>Hanches</p>
+                                <span>89 cm</span>
+                            </div>
+                        </div>
+                        <div class="measurement-row">
+                            <div class="measurement-item">
+                                <p>Pointure</p>
+                                <span>39 EU</span>
+                            </div>
+                            <div class="measurement-item">
+                                <p>Yeux</p>
+                                <span>Marrons</span>
+                            </div>
+                        </div>
+                        <div class="measurement-row">
+                            <div class="measurement-item">
+                                <p>Cheveux</p>
+                                <span>Noirs</span>
+                            </div>
+                            <div class="measurement-item">
+                                <p>Poids</p>
+                                <span>60 kg</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Video -->
+    <section id="video">
+        <div class="container">
+            <div class="section-header">
+                <h2>Book Vidéo</h2>
+            </div>
+            <div class="video-container">
+                <div class="video-wrapper">
+                    <video id="portfolioVideo" controls muted>
+                        <source src="assets/videos/video1.mp4" type="video/mp4">
+                        Votre navigateur ne supporte pas la lecture de vidéos.
+                    </video>
+                </div>
+                <div class="video-controls">
+                    <button class="sound-btn" id="soundToggle">Activer le son</button>
+                    <button class="replay-btn" id="replayBtn">Replay</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact">
+        <div class="container">
+            <div class="contact-content">
+                <h2>Collaborer avec Iny Mariama</h2>
+                <p>Pour toute demande de collaboration, réservation ou information, n'hésitez pas à me contacter.</p>
+                
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <i class="far fa-envelope"></i>
+                        <h3>Email</h3>
+                        <p>mariammbayam@gmail.com</p>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <h3>Téléphone</h3>
+                        <p>+237 66666666666</p>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <h3>Localisation</h3>
+                        <p>Douala, Ange Raphael-Campus2</p>
+                    </div>
+                </div>
+                
+                <form class="contact-form">
+                    <div class="form-group">
+                        <label for="name">Nom</label>
+                        <input type="text" id="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" required></textarea>
+                    </div>
+                    <button type="submit" class="submit-btn">Envoyer</button>
+                </form>
+                
+                <div class="signature">Iny Mariama</div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-logo">Iny Mariama</div>
+            <div class="footer-text">© 2023 L'Étoile de N'Djamena à Douala. Tous droits réservés.</div>
+            <div class="social-links">
+                <a href="#" class="social-link">
+                    <i class="fab fa-instagram"></i>
+                </a>
+                <a href="#" class="social-link">
+                    <i class="fab fa-tiktok"></i>
+                </a>
+                <a href="#" class="social-link">
+                    <i class="fab fa-linkedin-in"></i>
+                </a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="assets/js/script.js"></script>
+</body>
+</html>
